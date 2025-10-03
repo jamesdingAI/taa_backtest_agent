@@ -1,0 +1,45 @@
+# envexample — 环境变量模板
+# 使用方法：复制为 .env 并填写你的 API/Token
+
+# =====================
+# 大模型 API 配置
+# =====================
+DEEPSEEK_API_KEY=
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+
+OPENAI_API_KEY=
+OPENAI_BASE_URL=https://api.openai.com/v1
+
+ANTHROPIC_API_KEY=
+
+GOOGLE_API_KEY=
+
+QWEN_API_KEY=
+QWEN_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
+
+# =====================
+# 数据源配置
+# =====================
+TUSHARE_TOKEN=
+
+# =====================
+# 应用设置（可选）
+# =====================
+APP_NAME=量化交易回测系统
+APP_VERSION=1.0.0
+DEBUG=true
+
+OUTPUT_DIR=./output
+REPORTS_DIR=./reports
+DATA_DIR=./data
+
+# =====================
+# 默认策略/资金参数（可选）
+# =====================
+DEFAULT_INITIAL_CAPITAL=100000
+DEFAULT_COMMISSION=0.001
+DEFAULT_RISK_PERCENT=0.02
+
+# 默认ETF资产代码（每行一个代码；若不设置使用内置默认）
+# 示例：
+# DEFAULT_ETF_ASSETS="123058.SZ\n512660.SH\n510300.SH\n511260.SH\n511090.SH\n562500.SH\n588000.SH\n516220.SH\n518800.SH\n513180.SH"

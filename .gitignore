@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.staging
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+data/
+datasets/
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Model files
+models/
+*.pkl
+*.joblib
+
+# Output files
+output/
+results/
+reports/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# API Keys (backup protection)
+api_keys.txt
+secrets.txt
+config_local.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+# Ignore auxiliary scripts
+scripts/
